@@ -19,8 +19,9 @@ $disks = getDisks();
     </style>
 </head>
 
+
 <body class="bg-dark text-white">
-<body class="bg-dark text-white">
+
 
     <div class="container py-5">
 
@@ -63,6 +64,42 @@ $disks = getDisks();
         </div>
 
     </div>
+
+   <section class="container my-5 text-dark">
+    <div class="card p-4 shadow">
+        <h2>Aggiungi un album</h2>
+        <form action="server.php" method="POST" class="form d-flex flex-column w-100 mx-auto justify-content-center">
+
+            <div class="form-floating mb-2">
+                <input type="text" name="title" id="title" class="form-control" placeholder="Titolo" required>
+                <label for="title">Titolo</label>
+            </div>
+
+            <div class="form-floating mb-2">
+                <input type="text" name="artist" id="artist" class="form-control" placeholder="Artista" required>
+                <label for="artist">Artista</label>
+            </div>
+
+            <div class="form-floating mb-2">
+                <input type="text" name="release" id="release" class="form-control" placeholder="Anno di uscita" required>
+                <label for="release">Anno di uscita</label>
+            </div>
+
+            <div class="form-floating mb-2">
+                <input type="text" name="genre" id="genre" class="form-control" placeholder="Genere" required>
+                <label for="genre">Genere musicale</label>
+            </div>
+
+            <div class="form-floating mb-2">
+                <input type="url" name="cover" id="cover" class="form-control" placeholder="URL Copertina" required>
+                <label for="cover">URL Immagine di copertina</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary mt-3">Aggiungi Album</button>
+
+        </form>
+    </div>
+</section>
 
     
 </body>
