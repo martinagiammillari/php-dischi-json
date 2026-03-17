@@ -1,0 +1,37 @@
+[
+  {
+    "title": "NIRATIAS",
+    "artist": "Chevelle",
+    "release": "2021",
+    "genre": "Alternative Rock",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/b/b8/Chevelle_-_Niratias.png"
+  },
+  {
+    "title": "Pretty Monster",
+    "artist": "The Blue Stones",
+    "release": "2022",
+    "genre": "Blues Rock",
+    "cover": "https://m.media-amazon.com/images/I/71SsS+hI6GL._UF1000,1000_QL80_.jpg"
+  },
+  {
+    "title": "We Were Exploding Anyway",
+    "artist": "65daysofstatic",
+    "release": "2010",
+    "genre": "Electronica",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/3/3b/65daysofstatic_-_We_Were_Exploding_Anyway.jpg"
+  },
+  {
+    "title": "Amnesiac",
+    "artist": "Radiohead",
+    "release": "2001",
+    "genre": "Experimental Rock",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/8/8c/Radiohead_-_Amnesiac_album_art.jpg"
+  },
+  {
+    "title": "Lazer Guided Melodies",
+    "artist": "Spiritualized",
+    "release": "1992",
+    "genre": "Space Rock",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/1/1a/Spiritualized_-_Lazer_Guided_Melodies.jpg"
+  }
+]
